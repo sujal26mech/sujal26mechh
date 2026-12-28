@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2E8B57&height=220&section=header&text=Sujal%20Patil&fontSize=55&fontColor=ffffff&desc=Where%20machines%20meet%20code&descAlignY=55&descSize=18" width="100%" alt="Sujal Patil" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=2E8B57&height=220&section=header&text=Sujal%20Patil&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=Where%20machines%20meet%20code&descAlignY=58&descSize=18" width="100%" alt="Sujal Patil" />
 </p>
 
 <p align="center">
