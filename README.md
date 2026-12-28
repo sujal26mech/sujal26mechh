@@ -41,4 +41,10 @@
 | Electronics | Learning | Arduino |
 | Developer tools | Learning | Git, GitHub and VS Code |
 
-## 💚 Featured
+## 💚 Featured Projects
+
+### 📐 Orthographic and Isometric AutoCAD Models
+
+Orthographic views show an object one face at a time. As college engineering drawing practice, I turn these 2D views into isometric models in AutoCAD.
+
+**Stack:** AutoCAD
